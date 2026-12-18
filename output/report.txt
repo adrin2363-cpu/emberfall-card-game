@@ -1,0 +1,15 @@
+EMBERFALL — deterministic rules and balance report
+Assertions: 8 passed
+✓ seeded games are deterministic
+✓ energy refills and hand limit holds
+✓ occupied lane and unaffordable plays are rejected
+✓ targeted spell without a target is rejected
+✓ Guard, Drain, Blast, Rally, Pierce and Ward have effects
+✓ lane bonus applies only to matching suit
+✓ win, loss and round-10 tiebreak trigger (ties go to Warden)
+✓ table demo matches screenshot life and board shape
+Mirror AI games: 240
+First-player win rate: 55.0% (132/240)
+Average rounds: 8.20
+Average damage to Warden: 17.72
+Roster: 48 creatures, 8 spells
